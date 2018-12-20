@@ -1,2 +1,2 @@
-This a school project.
-Nothing to see here
+This a school project. <br />
+Nothing to see here.
